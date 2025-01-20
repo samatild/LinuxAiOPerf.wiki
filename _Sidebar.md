@@ -2,7 +2,7 @@
 
 ## Getting Started
 * [Home](./Home)
-* [Linux AiO Explained](01-LinuxAiO-Explained)
+* [Linux AiO Explained](./01-LinuxAiO-Explained)
 * [Compatibility and Requirements](./02%20-%20Compatibility%20and%20Requirements.md)
   * [Requirements for the Linux collector script](02%20-%20Compatibility%20and%20Requirements.md)
 
