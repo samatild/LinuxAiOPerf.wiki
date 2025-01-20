@@ -3,8 +3,8 @@
 ## Getting Started
 * [Home](./Home)
 * [Linux AiO Explained](./LinuxAiOExplained)
-* [Compatibility and Requirements](./02%20-%20Compatibility%20and%20Requirements.md)
-  * [Requirements for the Linux collector script](02%20-%20Compatibility%20and%20Requirements.md)
+* [Compatibility and Requirements](./02-Compatibility-and-Requirements)
+  * [Requirements for the Linux collector script](02-Compatibility-and-Requirements#)
 
 ## Usage Guide
 * [How to Collect Data](./03-How-to-collect-Data)
